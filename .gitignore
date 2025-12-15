@@ -1,0 +1,22 @@
+# mac
+.DS_Store
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# course archives
+*.tar.gz
+
+# common bioinformatics large files
+*.sam
+*.bam
+*.fastq
+*.fq
+
+# logs / outputs
+*.log
+*.out
